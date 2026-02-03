@@ -1,0 +1,25 @@
+setcpm(85/4)
+
+// PIANO
+setcpm(85/4)
+
+// D:minor KEY
+
+
+// // BREAK
+$: s("breaks:4").slice(8, "0 0 2 3 4 1 6 [5 2]").legato(1)
+
+
+// // ACCORDION STYLE SAMPLE
+$: note("<[D3,F3,A3] [A3,C3,E3] [D3,F3,A3] [[D3,F3,A3] [A3,C3,E3]]>").s("gm_accordion:7").gain(0.20)
+
+
+
+// BASS
+$: note("<[D2 D2] D3 D2 [D3[E2 F2]]*2 [D2 D2] D3 [D2 [D3 D2]] [E3 D3 [C2]]>*4").s("gm_acoustic_bass").distort(0.4).gain(0.95)
+
+
+//  VOX
+
+
+// Acapella link 
